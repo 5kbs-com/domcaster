@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://domcaster.kio.run/sitemap.xml

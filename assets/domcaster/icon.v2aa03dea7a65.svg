@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" role="img" aria-labelledby="domcaster-title domcaster-desc">
+  <title id="domcaster-title">DOMCaster</title>
+  <desc id="domcaster-desc">A white play symbol on an orange, blue, and yellow shield. HTML, CSS, and JavaScript in motion. Transparent background.</desc>
+  <defs>
+    <clipPath id="domcaster-shield">
+      <path d="M144 96H880L812 840 512 928 212 840Z"/>
+    </clipPath>
+    <clipPath id="domcaster-face">
+      <path d="M207 156H817L756 794 512 866 268 794Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#domcaster-shield)">
+    <path d="M0 0H645L512 512 0 668Z" fill="#D95421"/>
+    <path d="M0 668 512 512 379 1024H0Z" fill="#D4A51A"/>
+    <path d="M645 0H1024V1024H379L512 512Z" fill="#0875B0"/>
+    <g clip-path="url(#domcaster-face)">
+      <path d="M0 0H645L512 512 0 668Z" fill="#F36C32"/>
+      <path d="M0 668 512 512 379 1024H0Z" fill="#F4C939"/>
+      <path d="M645 0H1024V1024H379L512 512Z" fill="#119BDF"/>
+    </g>
+  </g>
+  <path d="M410 337 695 500Q705 506 695 512L410 675Q400 681 400 669V343Q400 331 410 337Z" fill="#FFF"/>
+</svg>
